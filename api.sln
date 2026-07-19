@@ -1,0 +1,60 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RedeLuz.Api", "api\RedeLuz.Api.csproj", "{BA32B0DC-3C1D-4715-A58C-1BDC52AC799D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RedeLuz.Domain", "RedeLuz.Domain\RedeLuz.Domain.csproj", "{A41C0106-820F-49EB-984D-BF175F77016F}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "2- Core", "2- Core", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RedeLuz.Application", "RedeLuz.Application\RedeLuz.Application.csproj", "{63AF4619-0898-4C5E-B4A1-B6F25191949A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RedeLuz.Infrastructure.IoC", "RedeLuz.Infrastructure.IoC\RedeLuz.Infrastructure.IoC.csproj", "{07D3066A-EF58-421E-9865-6615F81310B1}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "1- Api", "1- Api", "{BE8C9F1D-6CA7-4364-AE5C-4AB99BA6D7FA}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RedeLuz.Infrastructure", "RedeLuz.Infrastructure\RedeLuz.Infrastructure.csproj", "{77C705AE-3212-439F-BF29-837EC7EEC132}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{BA32B0DC-3C1D-4715-A58C-1BDC52AC799D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BA32B0DC-3C1D-4715-A58C-1BDC52AC799D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BA32B0DC-3C1D-4715-A58C-1BDC52AC799D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BA32B0DC-3C1D-4715-A58C-1BDC52AC799D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A41C0106-820F-49EB-984D-BF175F77016F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A41C0106-820F-49EB-984D-BF175F77016F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A41C0106-820F-49EB-984D-BF175F77016F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A41C0106-820F-49EB-984D-BF175F77016F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{63AF4619-0898-4C5E-B4A1-B6F25191949A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{63AF4619-0898-4C5E-B4A1-B6F25191949A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{63AF4619-0898-4C5E-B4A1-B6F25191949A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{63AF4619-0898-4C5E-B4A1-B6F25191949A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{07D3066A-EF58-421E-9865-6615F81310B1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{07D3066A-EF58-421E-9865-6615F81310B1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{07D3066A-EF58-421E-9865-6615F81310B1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{07D3066A-EF58-421E-9865-6615F81310B1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{77C705AE-3212-439F-BF29-837EC7EEC132}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{77C705AE-3212-439F-BF29-837EC7EEC132}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{77C705AE-3212-439F-BF29-837EC7EEC132}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{77C705AE-3212-439F-BF29-837EC7EEC132}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{BA32B0DC-3C1D-4715-A58C-1BDC52AC799D} = {BE8C9F1D-6CA7-4364-AE5C-4AB99BA6D7FA}
+		{A41C0106-820F-49EB-984D-BF175F77016F} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{63AF4619-0898-4C5E-B4A1-B6F25191949A} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{07D3066A-EF58-421E-9865-6615F81310B1} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{77C705AE-3212-439F-BF29-837EC7EEC132} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {D36B3E17-B5B6-4E62-A7F9-6BA77A4096DD}
+	EndGlobalSection
+EndGlobal
